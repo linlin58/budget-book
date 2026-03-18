@@ -1,0 +1,15 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(git add:*)",
+      "Bash(git commit:*)",
+      "Bash(npx shadcn@latest init --defaults)",
+      "Bash(npx shadcn@latest add input label card badge separator dropdown-menu --yes)",
+      "Bash(npm run:*)",
+      "Bash(npm install:*)",
+      "mcp__Claude_Preview__preview_start",
+      "Bash(node -e \":*)",
+      "Bash(cmd /c \"attrib +P \"\"C:\\\\Users\\\\haeri\\\\OneDrive\\\\Desktop\\\\Claude\\\\budget_book\"\" /S /D 2>&1\")"
+    ]
+  }
+}
